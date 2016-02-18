@@ -1,1 +1,1 @@
-Welcome to the vim-talk wiki!
+- [History](/wiki/history)
