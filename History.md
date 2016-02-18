@@ -1,5 +1,3 @@
-# History
-
 - Technical Limitations
 
 A little while ago (roughly 40 years), the way people used computers was slightly
